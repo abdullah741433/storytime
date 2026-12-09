@@ -1,0 +1,39 @@
+STORYTIME DAILY POSTER - setup and demo video
+==============================================
+
+A. ONE-TIME SETUP
+1. Install Python from python.org (tick "Add Python to PATH" in the installer).
+2. Make a folder, e.g. Documents\Storytime, and put storytime_poster.py in it.
+3. Make a folder called "videos" inside it and put one finished story video (.mp4) there.
+
+B. SET UP THE SANDBOX IN TIKTOK (TikTok requires the demo to use it)
+1. In the developer portal, open your app and click "Sandbox" at the top, then create a sandbox.
+2. In the sandbox, add the same things as Production:
+   - Products: Login Kit and Content Posting API (turn on Direct Post)
+   - Login Kit redirect URI: https://abdullah741433.github.io/storytime/callback/
+3. Under "Target users", add your own TikTok account (you'll need to log in to confirm).
+4. Copy the sandbox Client key and Client secret.
+
+C. RUN IT
+1. Open the folder, click the address bar, type  cmd  and press Enter.
+2. Type:  python storytime_poster.py  and press Enter. Your browser opens the app.
+3. Paste the sandbox Client key and Client secret, and click Save.
+   (These stay on your computer only.)
+
+D. RECORD THE DEMO (Win+Alt+R to start and stop; Mac: Cmd+Shift+5)
+Record the browser window, start to finish, in one take:
+1. Show https://abdullah741433.github.io/storytime/ (the website), then switch to the app tab.
+2. Click "Log in with TikTok", sign in, and approve the permissions.
+3. On the Storytime page that appears, copy the code, paste it into Step 2 and click Connect account.
+4. Point out your TikTok name and avatar at the top (this is user.info.basic).
+5. Draft upload (video.upload): pick the video, choose "Send to my TikTok inbox as a draft",
+   click Send to TikTok and wait for "Done!". Then show the draft notification in the TikTok app
+   or tiktok.com.
+6. Direct post (video.publish): choose "Post directly", write a caption, pick
+   "Who can view this video" (only "Only me" works before TikTok approves your app),
+   tick the comment/duet/stitch boxes you want, click Send to TikTok and wait for "Posted!".
+   Then show the post on your TikTok profile.
+7. Stop recording. Upload the video file to the TikTok app review form.
+   Keep it under 50MB (a 1-2 minute 1080p recording usually is).
+
+If something fails, the app shows TikTok's error message on the page. Send me a screenshot.
