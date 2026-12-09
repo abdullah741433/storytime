@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Authorization - Storytime Daily Poster</title><link rel="stylesheet" href="style.css"></head><body>
+<nav><a href="./">Home</a><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+<h1>TikTok authorization</h1>
+<p id="msg">Waiting for a code from TikTok...</p>
+<p>Copy this code into the auto-poster's token step within a few minutes. It works only once.</p>
+<p><code id="code"></code></p>
+<button id="copy" hidden>Copy code</button>
+<script>
+const p=new URLSearchParams(location.search),c=p.get('code'),e=p.get('error');
+const msg=document.getElementById('msg'),box=document.getElementById('code'),btn=document.getElementById('copy');
+if(c){msg.textContent='Success. Your authorization code:';box.textContent=c;btn.hidden=false;btn.onclick=()=>navigator.clipboard.writeText(c).then(()=>btn.textContent='Copied');}
+else if(e){msg.textContent='TikTok returned an error: '+e+' '+(p.get('error_description')||'');}
+</script>
+</body></html>
